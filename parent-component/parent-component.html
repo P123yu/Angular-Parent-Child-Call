@@ -1,6 +1,11 @@
 <p>parent-component works!</p>
 <app-child-component
   [childMessage]="parentData"
+  [userId]="userId"
   (messageEvent)="receiveMessage($event)"
 ></app-child-component>
 <p>Reply from Child: {{ reply }}</p>
+
+
+
+<button (click)="handleUserId()">Change User ID</button>
